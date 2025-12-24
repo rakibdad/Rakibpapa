@@ -1,9 +1,11 @@
 {
-  "showDialog": true,
-  "latestVersionCode": 2,
-  "latestVersionName": "1.1",
-  "title": "UPDATE AVAILABLE",
-  "message": "NEW UPDATE ON TG @RAKIBISAURA",
-  "UpdateButtonText": "DOWNLOAD",
-  "UpdateButtonUrl": "https://t.me/RAKIBISAURA"
+  "credit": "MR. NoOB",
+  "show_dialog": true,
+  "title": "🚀 Update Available",
+  "subtitle": "✨ New Version Release ✨",
+  "whatsnew": "• Improved app performance\n• Fixed major bugs\n• Enhanced security layers\n• Polished UI with smooth animations ",
+  "btn_update": "Update Now",
+  "btn_exit": "Exit",
+  "link": "https://t.me/EpicModsChannel"
 }
+
